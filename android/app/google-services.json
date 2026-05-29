@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "211638517756",
+    "project_id": "store-f9a82",
+    "storage_bucket": "store-f9a82.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:211638517756:android:0eecbabcebb24d076f3c79",
+        "android_client_info": {
+          "package_name": "com.storesonu.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyfTBTst0_S5DUkBVtciGjlhUr4tJFAk8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
